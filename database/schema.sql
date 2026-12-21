@@ -1,0 +1,3 @@
+-- CodeArena uses the existing code_arena schema. This file is intentionally non-destructive.
+-- Hibernate creates or updates entity tables on application startup (ddl-auto=update).
+-- Never run DROP DATABASE or recreate the schema to start the application.

@@ -1,0 +1,29 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+:root { font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182230; background: #f7f9fc; font-synthesis: none; text-rendering: optimizeLegibility; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #f7f9fc; }
+.problem-copy { white-space: pre-wrap; line-height: 1.7; }
+.problem-code { white-space: pre-wrap; overflow-wrap: anywhere; padding: 1rem; border: 1px solid #e4e9f0; border-radius: .5rem; background: #f7f9fc; }
+.problem-code code { background: transparent; color: #182230; padding: 0; }
+.submission-editor { min-height: 340px; resize: vertical; border: 0; border-radius: 0; padding: 1rem; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; line-height: 1.55; background: #101828; color: #e6edf7; }
+.submission-editor:focus { background: #101828; color: #e6edf7; box-shadow: inset 0 0 0 2px #86b7fe; }
+.contest-copy { white-space: pre-wrap; }
+.leaderboard-rank { min-width: 2.75rem; }
+.leaderboard-search { width: min(100%, 22rem); }
+.leaderboard-contest-select { width: min(100%, 20rem); }
+.leaderboard-table th, .leaderboard-table td { padding: .9rem 1rem; }
+.analytics-card { border-top: 3px solid #0d6efd !important; }
+.analytics-success { border-top-color: #198754 !important; }
+.analytics-warning { border-top-color: #ffc107 !important; }
+.analytics-info { border-top-color: #0dcaf0 !important; }
+.analytics-danger { border-top-color: #dc3545 !important; }
+.analytics-empty { padding: 2.5rem 1rem; color: #667085; text-align: center; }
+.analytics-chart-wrap { width: 100%; }
+.analytics-chart { display: block; width: 100%; overflow: visible; }
+.analytics-gridline { stroke: #e8edf3; stroke-width: 1; }
+.analytics-line { fill: none; stroke: #0d6efd; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.analytics-line-secondary { stroke: #6f42c1; stroke-dasharray: 5 4; stroke-width: 2; }
+.analytics-point { fill: #0d6efd; stroke: #fff; stroke-width: 1.5; }
+.analytics-legend { display: inline-block; width: .65rem; height: .65rem; border-radius: 50%; margin-right: .3rem; }
+.analytics-legend-primary { background: #0d6efd; }
+.analytics-legend-secondary { background: #6f42c1; }
